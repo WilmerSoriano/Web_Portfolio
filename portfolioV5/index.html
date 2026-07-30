@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wilmer Soriano | Cybersecurity Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Orbitron:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <div class="logo">Wilmer</div>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Home Section -->
+  <section id="home">
+    <div class="hero-left">
+      <div class="typing-container">
+        <span id="typing-text"></span><span class="cursor"></span>
+      </div>
+      <p class="tagline">
+        My name is Wilmer Soriano.<br>
+        I am a Computer Scientist passionate about Software & Network, with strong foundations in secure programming and cybersecurity.
+      </p>
+      <div class="btn-group">
+        <a href="mailto:wilmer.soriano@example.com" class="btn btn-primary">
+          <i class="fas fa-envelope"></i> Contact Me
+        </a>
+        <a href="resume.pdf" class="btn btn-outline" download>
+          <i class="fas fa-download"></i> Download Resume
+        </a>
+      </div>
+    </div>
+    <div class="hero-right">
+      <div class="hero-circle">
+        <!-- TODO: Replace with your actual profile image -->
+        <span class="hero-placeholder-text">Your<br>Photo</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about">
+    <div class="about-left">
+      <div class="about-img-container">
+        <!-- TODO: Replace with your image -->
+        <span class="img-placeholder">Your<br>Image</span>
+      </div>
+    </div>
+    <div class="about-right">
+      <h2 class="section-title">About Me</h2>
+      <div class="section-subtitle">My Background</div>
+
+      <div class="about-box" onclick="toggleBox(this)">
+        <div class="about-box-header">
+          <span>Education</span>
+          <i class="fas fa-chevron-right"></i>
+        </div>
+        <div class="about-box-content">
+          <div style="position:relative;">
+            <img src="" class="about-box-img" alt="College" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+            <div style="display:none;height:200px;align-items:center;justify-content:center;color:#475569;font-family:Orbitron;">College Image</div>
+          </div>
+          <div class="about-box-caption">Your University Name</div>
+          <div class="about-box-meta">Expected Graduation: May 20XX</div>
+          <p class="about-box-text">Details about your academic journey, major GPA, honors, and notable coursework.</p>
+        </div>
+      </div>
+
+      <div class="about-box" onclick="toggleBox(this)">
+        <div class="about-box-header">
+          <span>Computer Science</span>
+          <i class="fas fa-chevron-right"></i>
+        </div>
+        <div class="about-box-content">
+          <div style="position:relative;">
+            <img src="" class="about-box-img" alt="CS" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+            <div style="display:none;height:200px;align-items:center;justify-content:center;color:#475569;font-family:Orbitron;">CS Image</div>
+          </div>
+          <div class="about-box-caption">Core Computer Science</div>
+          <p class="about-box-text">Your foundation in algorithms, data structures, software engineering, databases, operating systems, and computer architecture.</p>
+        </div>
+      </div>
+
+      <div class="about-box" onclick="toggleBox(this)">
+        <div class="about-box-header">
+          <span>Cybersecurity</span>
+          <i class="fas fa-chevron-right"></i>
+        </div>
+        <div class="about-box-content">
+          <div style="position:relative;">
+            <img src="" class="about-box-img" alt="Cybersecurity" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+            <div style="display:none;height:200px;align-items:center;justify-content:center;color:#475569;font-family:Orbitron;">Security Image</div>
+          </div>
+          <div class="about-box-caption">Cybersecurity Focus</div>
+          <p class="about-box-text">Your security expertise: network security, ethical hacking, risk assessment, cryptography, incident response, and compliance.</p>
+        </div>
+      </div>
+
+      <div class="about-box" onclick="toggleBox(this)">
+        <div class="about-box-header">
+          <span>Knowledge & Tools</span>
+          <i class="fas fa-chevron-right"></i>
+        </div>
+        <div class="about-box-content">
+          <div style="position:relative;">
+            <img src="" class="about-box-img" alt="Tools" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+            <div style="display:none;height:200px;align-items:center;justify-content:center;color:#475569;font-family:Orbitron;">Tools Image</div>
+          </div>
+          <div class="about-box-caption">My Toolkit</div>
+          <p class="about-box-text">Platforms and tools you master daily: Wireshark, Metasploit, Nmap, Splunk, VS Code, Git, VMware, Kali Linux, and more.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills">
+    <h2 class="section-title">My Skills</h2>
+    <div class="section-subtitle">Technologies & Tools</div>
+    <div class="skills-container">
+      <!-- Easy to add more bubbles as needed -->
+      <div class="skill-bubble"><i class="fab fa-python"></i><span>Python</span></div>
+      <div class="skill-bubble"><i class="fab fa-js"></i><span>JavaScript</span></div>
+      <div class="skill-bubble"><i class="fab fa-html5"></i><span>HTML5</span></div>
+      <div class="skill-bubble"><i class="fab fa-css3-alt"></i><span>CSS3</span></div>
+      <div class="skill-bubble"><i class="fab fa-react"></i><span>React</span></div>
+      <div class="skill-bubble"><i class="fab fa-node-js"></i><span>Node.js</span></div>
+      <div class="skill-bubble"><i class="fas fa-database"></i><span>SQL</span></div>
+      <div class="skill-bubble"><i class="fab fa-git-alt"></i><span>Git</span></div>
+      <div class="skill-bubble"><i class="fab fa-linux"></i><span>Linux</span></div>
+      <div class="skill-bubble"><i class="fas fa-network-wired"></i><span>Networking</span></div>
+      <div class="skill-bubble"><i class="fas fa-shield-halved"></i><span>Security</span></div>
+      <div class="skill-bubble"><i class="fab fa-docker"></i><span>Docker</span></div>
+      <div class="skill-bubble"><i class="fab fa-aws"></i><span>AWS</span></div>
+      <div class="skill-bubble"><i class="fas fa-terminal"></i><span>Bash</span></div>
+    </div>
+  </section>
+
+  <!-- Experience Section -->
+  <section id="experience">
+    <h2 class="section-title">Experience</h2>
+    <div class="section-subtitle">Work History</div>
+    <div class="timeline">
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-date">2024 — Present</div>
+        <div class="timeline-content">
+          <h3>Cybersecurity Analyst Intern</h3>
+          <h4>Company Name | City, State</h4>
+          <ul>
+            <li>Monitored SIEM dashboards and analyzed security alerts for potential threats.</li>
+            <li>Assisted in vulnerability assessments and wrote remediation reports.</li>
+            <li>Shadowed incident response procedures and maintained documentation.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-date">2023 — 2024</div>
+        <div class="timeline-content">
+          <h3>IT Support Technician</h3>
+          <h4>University Help Desk | City, State</h4>
+          <ul>
+            <li>Provided tier-1 &amp; tier-2 support to university students and faculty.</li>
+            <li>Managed Active Directory accounts and resolved network connectivity issues.</li>
+            <li>Maintained hardware inventory and deployed software images across lab machines.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-date">Summer 2023</div>
+        <div class="timeline-content">
+          <h3>Software Engineering Intern</h3>
+          <h4>Tech Startup | Remote / City</h4>
+          <ul>
+            <li>Developed responsive frontend components using React and Tailwind CSS.</li>
+            <li>Collaborated on REST API design with Node.js/Express backend team.</li>
+            <li>Participated in agile sprints, wrote unit tests, and reviewed peer code.</li>
+ </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects">
+    <h2 class="section-title">Projects</h2>
+    <div class="section-subtitle">Featured Work</div>
+    <div class="projects-grid">
+      <a href="https://github.com/yourusername/network-intrusion-detection" target="_blank" class="project-card">
+        <h3>Network Intrusion Detection</h3>
+        <p>ML-powered IDS built with Python and Scapy that captures network traffic and flags anomalous behaviors in real time.</p>
+        <div class="project-tags">
+          <span class="tag">Python</span>
+          <span class="tag">Scapy</span>
+          <span class="tag">ML</span>
+        </div>
+        <div class="view-hint"><i class="fab fa-github"></i> View on GitHub</div>
+      </a>
+      <a href="https://github.com/yourusername/secure-file-vault" target="_blank" class="project-card">
+        <h3>Secure File Vault</h3>
+        <p>End-to-end encrypted cloud storage with client-side AES-256 encryption, secure key derivation, and 2FA support.</p>
+        <div class="project-tags">
+          <span class="tag">React</span>
+          <span class="tag">Node.js</span>
+          <span class="tag">Crypto</span>
+        </div>
+        <div class="view-hint"><i class="fab fa-github"></i> View on GitHub</div>
+      </a>
+      <a href="https://github.com/yourusername/vulnerability-scanner" target="_blank" class="project-card">
+        <h3>Vulnerability Scanner</h3>
+        <p>Automated port scanner leveraging the Nmap scripting engine, with a clean Flask web dashboard for reporting.</p>
+        <div class="project-tags">
+          <span class="tag">Python</span>
+          <span class="tag">Nmap</span>
+          <span class="tag">Flask</span>
+        </div>
+        <div class="view-hint"><i class="fab fa-github"></i> View on GitHub</div>
+      </a>
+      <a href="https://github.com/yourusername/password-manager-cli" target="_blank" class="project-card">
+        <h3>Password Manager CLI</h3>
+        <p>A secure command-line password vault using PBKDF2 hashing, cryptographically random generation, and encrypted SQLite.</p>
+        <div class="project-tags">
+          <span class="tag">C++</span>
+          <span class="tag">SQLite</span>
+          <span class="tag">OpenSSL</span>
+        </div>
+        <div class="view-hint"><i class="fab fa-github"></i> View on GitHub</div>
+      </a>
+    </div>
+
+    <!-- Project Demo Video -->
+    <div class="video-section">
+      <h3 style="font-family:Orbitron;color:white;margin-bottom:1.2rem;font-size:1.4rem;letter-spacing:1px;">Project Demo Video</h3>
+      <div class="video-wrapper">
+        <!-- TODO: Replace this placeholder with your actual video -->
+ <!-- Example: <video controls><source src="demo.mp4" type="video/mp4"></video> -->
+        <div class="video-placeholder">
+          <i class="fas fa-play-circle"></i>
+          <span>Your Demo Video</span>
+          <span>Replace with &lt;video&gt; tag or embed link</span>
+        </div>
+      </div>
+      <div style="margin-top:2rem;">
+        <a href="https://github.com/yourusername" target="_blank" class="btn btn-primary">
+          <i class="fab fa-github"></i> View Project on GitHub
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <h2 class="section-title">Contact</h2>
+    <div class="section-subtitle">Let's Connect</div>
+    <p class="contact-text">
+      I'm always open to discussing new opportunities, cybersecurity topics, or software projects. Feel free to reach out!
+    </p>
+    <div class="social-links">
+      <a href="https://linkedin.com/in/yourprofile" target="_blank" class="social-link" title="LinkedIn">
+        <i class="fab fa-linkedin-in"></i>
+      </a>
+      <a href="https://github.com/yourusername" target="_blank" class="social-link" title="GitHub">
+        <i class="fab fa-github"></i>
+      </a>
+      <a href="mailto:wilmer.soriano@example.com" class="social-link" title="Email">
+        <i class="fas fa-envelope"></i>
+      </a>
+    </div>
+  </section>
+
+  <footer>
+    &copy; 2026 Wilmer Soriano. All rights reserved.
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
