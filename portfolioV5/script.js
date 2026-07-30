@@ -25,7 +25,8 @@ function typeLoop() {
     let speed = isDeleting ? 60 : 110;
 
     if (!isDeleting && charIndex === current.length) {
-    speed = 1800; // pause at full word isDeleting = true;
+    speed = 1800; // pause at full word 
+    isDeleting = true;
     } else if (isDeleting && charIndex === 0) {
     isDeleting = false;
     phraseIndex = (phraseIndex + 1) % phrases.length;
