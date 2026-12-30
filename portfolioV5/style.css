@@ -86,7 +86,7 @@ section { min-height: 100vh; padding: 7rem 5% 5rem; position: relative; }
     align-items: center;
     justify-content: center;
     gap: 5rem;
-    background: radial-gradient(circle at top right, #1725540%, #0a0a0a 60%);
+    background: radial-gradient(circle at top right, 1725540%, #0a0a0a 60%);
 }
 .hero-left { flex: 1.2; }
 .hero-right {
@@ -253,7 +253,7 @@ padding: 2rem;
     max-height: 70px;
 }
 .about-box.expanded { 
-    max-height: 700px; 
+    max-height: 3000px; 
     border-color: var(--blue); 
     box-shadow: 0 10px 40px rgba(37,99,235,0.15);
 }
@@ -312,7 +312,19 @@ padding: 2rem;
     color: #f8fafc; font-weight: 700; font-size: 1.1rem;
 }
 .about-box-meta { color: var(--blue-light); font-size: 0.9rem; font-weight: 500; }
-.about-box-text { color: #cbd5e1; line-height: 1.7; }
+.about-box-text {
+    color: #cbd5e1;
+    line-height: 1.75;
+    font-size: clamp(0.95rem, 1.5vw, 1.05rem);
+
+    /* Keep text readable at every screen size */
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+    white-space: normal;
+    overflow-wrap: anywhere;
+    word-break: normal;
+}
 
 /* Skills */
 #skills {
@@ -615,3 +627,135 @@ footer {
     .skill-bubble i { font-size: 2rem; }
     .social-link { width: 60px; height: 60px; font-size: 1.5rem; }
 }
+
+
+/* ========================================
+   RESPONSIVE NAVBAR - DESKTOP AND MOBILE
+======================================== */
+
+nav {
+    gap: 1rem;
+    min-width: 0;
+}
+
+.logo {
+    flex: 0 0 auto;
+    white-space: nowrap;
+}
+
+.nav-links {
+    display: flex;
+    flex: 1 1 auto;
+    min-width: 0;
+
+    justify-content: flex-start;
+    align-items: center;
+
+    gap: clamp(0.8rem, 1.8vw, 1.8rem);
+
+    overflow-x: auto;
+    overflow-y: hidden;
+
+    white-space: nowrap;
+    flex-wrap: nowrap;
+
+    padding: 0.5rem 0.25rem;
+
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+
+    -webkit-overflow-scrolling: touch;
+}
+
+.nav-links::-webkit-scrollbar {
+    display: none;
+}
+
+.nav-links li {
+    flex: 0 0 auto;
+    display: flex;
+    align-items: center;
+}
+
+.nav-links a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    white-space: nowrap;
+
+    /* Larger clickable area around the text */
+    padding: 0.65rem 0.45rem;
+    margin: 0;
+
+    line-height: 1.4;
+    border-radius: 5px;
+}
+
+/* Persistent selected-link appearance */
+.nav-links a.is-active {
+    color: var(--blue-light);
+    transform: translateY(-6px);
+    text-shadow: 0 0 12px rgba(96, 165, 250, 0.75);
+}
+
+.nav-links a.is-active::after {
+    width: 100%;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    nav {
+        padding: 1rem 4%;
+        gap: 0.8rem;
+    }
+
+    .logo {
+        font-size: 1rem;
+        letter-spacing: 1px;
+    }
+
+    .nav-links {
+        gap: 0.8rem;
+        font-size: 0.8rem;
+    }
+
+    .nav-links a {
+        padding: 0.6rem 0.35rem;
+    }
+}
+
+/* Very narrow phones */
+@media (max-width: 380px) {
+    .logo {
+        font-size: 0.85rem;
+    }
+
+    .nav-links {
+        gap: 0.65rem;
+        font-size: 0.75rem;
+    }
+}
+
+/* Respect reduced-motion preferences */
+@media (prefers-reduced-motion: reduce) {
+    .nav-links a,
+    .nav-links a::after {
+        transition: none;
+    }
+}
+
+
+html {
+    scroll-behavior: smooth;
+}
+
+section {
+    scroll-margin-top: 90px;
+}
+
+.nav-links a {
+    display: inline-block;
+    padding: 12px 8px;
+}
+

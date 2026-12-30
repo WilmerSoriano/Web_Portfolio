@@ -7,6 +7,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Orbitron:wght@500;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="preload" as="image" href="images/hero/heroImage.png" fetchpriority="high"> <!--Fixed issue with loading hero-->
   <link rel="stylesheet" href="style.css">
   <link rel="icon" href="images/favicon/favicon.ico"> <!--<a href="https://www.flaticon.com/free-icons/cyber-security" title="cyber security icons">Cyber security icons created by juicy_fish - Flaticon</a>-->
 </head>
@@ -16,7 +17,7 @@
   <nav>
     <div class="logo">Wilmer.Soriano</div>
     <ul class="nav-links">
-      <li><a href="#home">Home</a></li>
+      <li><a href="#home">Home</a></li><!--Fixed the http link-->
       <li><a href="#about">About</a></li>
       <li><a href="#skills">Skills</a></li>
       <li><a href="#experience">Experience</a></li>
@@ -33,7 +34,7 @@
       </div>
       <p class="tagline">
         My name is Wilmer Soriano.<br>
-        I am a Computer Science graduate passionate about software engineering, IT infrastructure, and cybersecurity, with a strong foundation in backend development, networking, and secure programming.
+        I am a Computer Science graduate passionate about software engineering and cybersecurity, with a strong foundation in backend development, networking, and secure programming.
       </p>
       <div class="btn-group">
         <a href="mailto:soriano.w@outlook.com" class="btn btn-primary">
@@ -48,7 +49,7 @@
     <div class="hero-right">
       <div class="hero-circle">
         <!-- HEROOO IMAGE -->
-        <img src="images/hero/heroImage.png" alt="Wilmer Soriano">
+        <img src="images/hero/heroImage.png" alt="Wilmer Soriano" fetchpriority="high" decoding="async">
       </div>
     </div>
   </section>
@@ -80,7 +81,7 @@
           </div>
           <div class="about-box-caption">University of Texas at Arlington</div>
           <div class="about-box-meta">August 2021 - December 2025</div>
-          <p class="about-box-text">Graduated with a Bachelor of Science in Computer Science, concentrating in Cybersecurity. Completed the requirements for a Cybersecurity Certificate.</p>
+          <p class="about-box-text">Graduated with a <b>Bachelor of Science in Computer Science</b>, concentrating in Cybersecurity. Completed the requirements for a <b>Cybersecurity Certificate</b>.</p>
         </div>
       </div>
 
@@ -119,7 +120,7 @@
 
       <div class="about-box" onclick="toggleBox(this)">
         <div class="about-box-header">
-          <span>Where I am now!</span>
+          <span>Where am I now!</span>
           <i class="fas fa-chevron-right"></i>
         </div>
         <div class="about-box-content">
@@ -129,10 +130,15 @@
             <div style="display:none;height:200px;align-items:center;justify-content:center;color:#475569;font-family:Orbitron;">Tools Image</div>
           </div>
           <div class="about-box-caption">My knowledge and tools</div>
-          <p class="about-box-text">In <b>Software Developer</b>, I am currentlty focused in Java working with Spring-Boot, Spring MVC, Hibernate/JPA, REST API, Docker, Linux, MySQL.
-                                    <br><br>As for <b>Networking</b>, I am experienced in Python-script, Wireshark, Cisco Packet Tracer, Nmap, VMware, Kali Linux, analyzing network traffic, and documenting technical solutions.
-                                    <br><br>Whether troubleshooting application issues or building software application from the ground up, <br>I enjoy investigating problems and finding reliable solutions.
-        </p>
+          <p class="about-box-text">
+            As a <b>Software Developer: </b>
+            I am currently focused on Java development/debugging while strengthening my software engineering fundamentals through Spring Boot, Maven, REST APIs, Docker, Linux, and MySQL.
+            
+            <br><br>As a <b>Networking & Security: </b>
+            I continue to strengthen my cybersecurity fundamentals using Python scrips for cryptography and tools such as PowerShell, Wireshark, and Packet Tracer for network analysis.
+            
+            <br><br>Whether debugging software or analyzing network vulnerabilities, I am driven by the challenge of understanding how systems fail and how they can be made more secure. I aim to apply my foundation in software development and cybersecurity to build reliable systems and address real-world security challenges.
+          </p>
         </div>
       </div>
     </div>
@@ -153,7 +159,6 @@
             <div class="skill-bubble"><i class="fab fa-docker"></i><span>Docker</span></div>
 
             <div class="skill-bubble"><i class="fas fa-leaf"></i><span>Spring Boot</span></div>
-            <div class="skill-bubble"><i class="fas fa-layer-group"></i><span>Spring MVC</span></div>
             <div class="skill-bubble"><i class="fas fa-code-branch"></i><span>Maven</span></div>
 
             <div class="skill-bubble"><i class="fas fa-server"></i><span>REST APIs</span></div>
@@ -180,10 +185,8 @@
             <div class="skill-bubble"><i class="fas fa-network-wired"></i><span>TCP/IP</span></div>
             <div class="skill-bubble"><i class="fas fa-globe"></i><span>DNS/DHCP</span></div>
             <div class="skill-bubble"><i class="fas fa-sitemap"></i><span>VLANs</span></div>
-            <div class="skill-bubble"><i class="fas fa-lock"></i><span>VPN/NAT</span></div>
 
             <div class="skill-bubble"><i class="fas fa-project-diagram"></i><span>OSI Model</span></div>
-            <div class="skill-bubble"><i class="fas fa-tools"></i><span>Network Troubleshooting</span></div>
 
             <div class="skill-bubble"><i class="fas fa-search"></i><span>Wireshark</span></div>
             <div class="skill-bubble"><i class="fas fa-crosshairs"></i><span>Nmap</span></div>
@@ -200,6 +203,22 @@
     <h2 class="section-title">Experience</h2>
     <div class="section-subtitle">Work History</div>
     <div class="timeline">
+      
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-date">August 2026 - Present</div>
+        <div class="timeline-content">
+          <h3>Information Technology Support Specialist</h3>
+          <h4>Nation's Best Holdings, LLC | Addison, TX</h4>
+          <ul>
+            <li>Managed over 1,000+ laptops and desktops using NinjaOne RMM, performing endpoint monitoring, remote troubleshooting, software deployment, patch management, and routine maintenance.</li>
+            <li>Utilize PowerShell to diagnose technical issues, executed commands, and develop scripts to improve IT support efficiency.</li>
+            <li>Administer and support Microsoft 365 Admin Center, Windows 11/10, Microsoft Azure, Microsoft Entra ID, including user account provisioning, license assignments, and account management.</li>
+            <li>Supported requests through Zendesk by troubleshooting issues, documenting resolutions, prioritizing tickets, and escalating complex technical problems.</li>
+          </ul>
+        </div>
+      </div>
+
       <div class="timeline-item">
         <div class="timeline-dot"></div>
         <div class="timeline-date">May 2026 - August 2026</div>
@@ -207,12 +226,13 @@
           <h3>Contact Center Agent - Seasonal role</h3>
           <h4>Moxie Pest Control | Irving, TX</h4>
           <ul>
-            <li>Managed 60+ daily inbound and outbound customer interactions using NICE CXone and enterprise CRM platforms while maintaining high service quality and issue resolution.</li>
+            <li>Managed 50+ daily inbound and outbound customer interactions using NICE CXone and enterprise CRM platforms while maintaining high service quality and issue resolution.</li>
             <li>Collaborated with cross-functional team members using Google Workspace and Microsoft Excel to track customer cases, achieving a 90%+ task completion rate.</li>
             <li>Maintained accurate customer records by performing CRM data updates, documentation, and quality audits, improving data integrity and workflow efficiency.</li>
           </ul>
         </div>
       </div>
+      
       <div class="timeline-item">
         <div class="timeline-dot"></div>
         <div class="timeline-date">March 2023 — May 2025</div>
@@ -226,6 +246,7 @@
           </ul>
         </div>
       </div>
+
       <div class="timeline-item">
         <div class="timeline-dot"></div>
         <div class="timeline-date">July 2022 - May 2023</div>
@@ -236,9 +257,11 @@
             <li>Efficiently multitasked using Microsoft Word, Excel, Adobe, and Office 365 applications to manage document processing and handle personal user data, including account activity and transaction flow</li>
             <li>Supported administrative operations by organizing documents, managing schedules, and maintaining accurate records.</li>
             <li>Welcomed and guided new visitors in the office, offering thorough explanations of UTA parking policies and regulations.</li>
- </ul>
+          </ul>
         </div>
       </div>
+
+
     </div>
   </section>
 
@@ -247,40 +270,31 @@
     <h2 class="section-title">Projects</h2>
     <div class="section-subtitle">Featured Work</div>
     <div class="projects-grid">
-      <a href="https://github.com/WilmerSoriano/More_Java/tree/main/Software_Testing" target="_blank" class="project-card">
-        <h3>Automating Software testing & Debugging</h3>
-        <p>Performing a control-flow testing on a fault-seeded Java program (PrintTokens.java), demonstraiting QA skills and analysis.</p>
-        <div class="project-tags">
-          <span class="tag">Java</span>
-          <span class="tag">JUnit 5</span>
-          <span class="tag">JaCoCo</span>
-          <span class="tag">Doc</span>
-        </div>
-        <div class="view-hint"><i class="fab fa-github"></i> View on GitHub</div>
-      </a>
       <a href="https://github.com/WilmerSoriano/Queue-Management.git" target="_blank" class="project-card">
-        <h3>Network based queue management System</h3>
-        <p>Designed and crated a queue to assist teacher in efficiently managing students, While maintaining stake holders in a secure network environment.</p>
+        <h3>Queue Management System</h3>
+        <p>Designed and created a queue to assist teacher in efficiently managing students, while maintaining students in a secure network environment.</p>
         <div class="project-tags">
           <span class="tag">Python</span>
+          <span class="tag">Network</span>
           <span class="tag">UDP</span>
           <span class="tag">Hardware</span>
         </div>
         <div class="view-hint"><i class="fab fa-github"></i> View on GitHub</div>
       </a>
-      <a href="https://github.com/WilmerSoriano/LaLigaStats2024-25.git" target="_blank" class="project-card">
-        <h3>RESTful API application</h3>
-        <p>A RESTful API dtabase that allows client to interact through website interface comunication with MySQL, CRUD, and secure API interaction.</p>
+      <a href="https://monaarchives.netlify.app/" target="_blank" class="project-card">
+        <h3>RESTful API Web-app</h3>
+        <p>MonaArchives is a full-stack application built to organize, manage, and keep track of bookmarked manga, manhwa, manhua, LN, and webnovel.</p>
         <div class="project-tags">
           <span class="tag">Java</span>
           <span class="tag">Spring-Boot</span>
-          <span class="tag">Mvn</span>
-          <span class="tag">MySQL</span>
+          <span class="tag">Maven</span>
+          <span class="tag">Docker</span>
+          <span class="tag">PostgreSQL</span>
         </div>
         <div class="view-hint"><i class="fab fa-github"></i> View on GitHub</div>
       </a>
       <a href="https://github.com/WilmerSoriano/Sole_Temperature.git" target="_blank" class="project-card">
-        <h3>Secure weather API application</h3>
+        <h3>Secure Weather API application</h3>
         <p>A secure desktop weather application built using PyQt for the GUI and the OpenWeatherMap API to fetch live weather data report using HTTP request.</p>
         <div class="project-tags">
           <span class="tag">Python</span>
@@ -290,11 +304,22 @@
         </div>
         <div class="view-hint"><i class="fab fa-github"></i> View on GitHub</div>
       </a>
+      <a href="https://github.com/WilmerSoriano/More_Java/tree/main/Software_Testing" target="_blank" class="project-card">
+        <h3>Automating Software testing & Debugging</h3>
+        <p>Performing a control-flow testing on a fault-seeded Java program (PrintTokens.java), demonstrating QA skills and analysis.</p>
+        <div class="project-tags">
+          <span class="tag">Java</span>
+          <span class="tag">JUnit 5</span>
+          <span class="tag">JaCoCo</span>
+          <span class="tag">Doc</span>
+        </div>
+        <div class="view-hint"><i class="fab fa-github"></i> View on GitHub</div>
+      </a>
     </div>
 
     <!-- Project Demo Video -->
     <div class="video-section">
-      <h3 style="font-family:Orbitron;color:white;margin-bottom:1.2rem;font-size:1.4rem;letter-spacing:1px;">Project Demo Video</h3>
+      
       <div class="video-wrapper">
         <!-- TODO: Replace this placeholder with your actual video -->
  <!-- Example: <video controls><source src="demo.mp4" type="video/mp4"></video> -->
@@ -336,7 +361,7 @@
   </section>
 
   <footer>
-    &copy; 2026 Wilmer Soriano. All rights reserved.
+    &copy; 2027 Wilmer Soriano. All rights reserved.
   </footer>
 
   <script src="script.js"></script>
